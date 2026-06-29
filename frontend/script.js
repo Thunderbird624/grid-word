@@ -1,0 +1,5 @@
+// script.js
+
+createBoard();
+
+initializeKeyboard();
